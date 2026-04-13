@@ -1,0 +1,4 @@
+interface:
+  display_name: "Foundry Contract Dev"
+  short_description: "Foundry Solidity standards, security, and tests"
+  default_prompt: "Use $foundry-contract-dev to build, review, test, or audit Solidity contracts in Foundry projects."

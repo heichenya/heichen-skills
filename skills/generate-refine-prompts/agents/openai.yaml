@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Architect"
+  short_description: "Generate and refine production-grade prompts"
+  default_prompt: "Use $generate-refine-prompts to draft and iterate a robust prompt with clear tool contracts and quality checks."
